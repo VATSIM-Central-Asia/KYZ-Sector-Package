@@ -18,7 +18,7 @@ ARTCC boundary:UCFO ACC:
 ARTCC high boundary:UCFM TMA:
 ARTCC high boundary:UCFO TMA:
 ARTCC low boundary:UCFD TMA:
-ARTCC low boundary:UCFK TMA:
+ARTCC low boundary:UCFK CTR:
 ARTCC low boundary:UCFL CTR:
 ARTCC low boundary:UCFL TMA:
 ARTCC low boundary:UCFM CTR:
